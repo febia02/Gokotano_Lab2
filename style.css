@@ -1,0 +1,408 @@
+/* 
+   PURPLE PIXELS — CAMPUS TECHNOLOGY WEEK
+   External stylesheet for Lab Activity 2
+*/
+
+/* 1. BASIC RESET AND PAGE DEFAULTS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background-color: #100e14;
+    color: #eeeaf5;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Required container: max-width 1000px and centered */
+.container {
+    width: min(100% - 40px, 1000px);
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Required paragraph element selector */
+p {
+    color: #c7c1d1;
+    margin-bottom: 16px;
+}
+
+/* Required grouping selector */
+h1, h2 {
+    color: #f5f1fb;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #eee8fa;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+/* 2. NAVIGATION */
+.site-header {
+    background-color: rgba(16, 14, 20, 0.96);
+    border-bottom: 1px solid #393342;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    color: #f5f1fb;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #aa8be5;
+}
+
+.nav-links {
+    list-style: none; /* Removes the bullets */
+    display: flex; /* Places links horizontally */
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: block;
+    color: #d5cede;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 9px 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Required link hover interaction */
+.nav-links a:hover {
+    background-color: #8265b5;
+    color: #100e14;
+}
+
+/* 3. HOME SECTION — Required ID selector */
+#home {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    background-color: #211d2b;
+
+    /* Local event-related image with a dark overlay for readable text */
+    background-image:
+        linear-gradient(90deg, rgba(16, 14, 20, 0.96), rgba(16, 14, 20, 0.58)),
+        url("images/event-bg.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.eyebrow {
+    color: #b69ae9;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(3.2rem, 9vw, 6.5rem);
+    font-weight: 900;
+    letter-spacing: -4px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #c7b2ed;
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    margin-bottom: 15px;
+}
+
+.hero-tagline {
+    max-width: 570px;
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+}
+
+.event-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 30px 0;
+}
+
+.event-details div {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-label {
+    color: #aa8be5;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.event-details strong {
+    color: #f5f1fb;
+    font-size: 0.95rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #aa8be5;
+    border-radius: 8px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button-primary {
+    background-color: #aa8be5;
+    color: #100e14;
+}
+
+.button:hover {
+    background-color: #c5b1ed;
+    transform: translateY(-2px);
+}
+
+/* 4. GENERAL CONTENT SECTIONS */
+.section {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+#about {
+    background-color: #100e14;
+}
+
+#about > p:last-child {
+    max-width: 790px;
+    font-size: 1.05rem;
+}
+
+/* 5. PROGRAM AND ACTIVITY CARDS */
+.program-section {
+    background-color: #1b1822;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+/* Required class selector: styles all three activity blocks */
+.activity-card {
+    background-color: #282331;
+    border: 1px solid #5b4b70;
+    border-radius: 14px;
+    padding: 22px; /* At least 15px of inner spacing */
+    margin: 15px 0; /* At least 15px of outer spacing */
+    min-height: 245px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.activity-card:hover {
+    border-color: #b69ae9;
+    transform: translateY(-4px);
+}
+
+.activity-number {
+    display: inline-block;
+    color: #b69ae9;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.activity-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.activity-card p {
+    font-size: 0.92rem;
+    margin-bottom: 0;
+}
+
+.schedule-title {
+    margin-top: 55px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: #211d2b;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #625675;
+    padding: 14px 16px;
+}
+
+th {
+    background-color: #73569f;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+td {
+    color: #d5cede;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #2a2535;
+}
+
+/* 6. JOIN SECTION */
+.join-section {
+    background-color: #100e14;
+}
+
+.join-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 28px 0;
+}
+
+.join-panel {
+    background-color: #211d2b;
+    border: 1px solid #494052;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.join-panel h3 {
+    margin-bottom: 13px;
+}
+
+.join-panel ol,
+.join-panel ul {
+    padding-left: 22px;
+    color: #c7c1d1;
+}
+
+.join-panel li {
+    padding: 4px 0;
+}
+
+.text-link {
+    display: inline-block;
+    color: #c5b1ed;
+    font-weight: 800;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* 7. FOOTER */
+.site-footer {
+    background-color: #211d2b;
+    border-top: 1px solid #393342;
+    padding: 28px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    color: #e5def0;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.site-footer span {
+    color: #aa8be5;
+}
+
+.site-footer .footer-small {
+    color: #91899e;
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+/* 8. SMALL-SCREEN LAYOUT */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .event-details {
+        gap: 18px;
+    }
+
+    .activity-grid,
+    .join-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}

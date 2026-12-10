@@ -1,0 +1,15 @@
+PURPLE PIXELS — LAB ACTIVITY 2 REFLECTION
+
+Name: Gokotano, Feb Mendy T.
+Section: BSCS 1A
+
+1. How did you use a class selector?
+I used the class selector .activity-card in the external CSS file. I assigned this class to the three activity blocks: Coding Workshop, Technology Quiz, and Student Project Showcase. This allowed me to apply the same background color, border, rounded corners, padding, and spacing to all three blocks without writing the same styles separately.
+
+2. Where did you use margin and padding, and how did their effects differ?
+I used padding inside the activity cards, navigation links, and content sections to create space between the content and the edges of their containers. I used margin to create space outside elements, such as the gaps around activity cards and the space between headings and other sections. Padding creates inner space, while margin creates outer space.
+
+3. What problem did you encounter, and how did you fix it?
+A possible issue was making the text readable over the event background image. I fixed this by placing a dark gradient overlay over the background image in CSS. I also used a responsive layout so the activity cards and navigation can adjust on smaller screens.
+
+Note: Edit this reflection to describe the actual problem you personally encountered while building and testing your webpage.
