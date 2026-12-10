@@ -11,5 +11,3 @@ I used padding inside the activity cards, navigation links, and content sections
 
 3. What problem did you encounter, and how did you fix it?
 A possible issue was making the text readable over the event background image. I fixed this by placing a dark gradient overlay over the background image in CSS. I also used a responsive layout so the activity cards and navigation can adjust on smaller screens.
-
-Note: Edit this reflection to describe the actual problem you personally encountered while building and testing your webpage.
